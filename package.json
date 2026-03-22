@@ -1,0 +1,16 @@
+{
+  "name": "actualbudget-splitwise-claude",
+  "version": "1.0.0",
+  "description": "Receipt scanner service that creates split transactions in Actual Budget using Claude Vision",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@actual-app/api": "^25.3.1",
+    "@anthropic-ai/sdk": "^0.39.0",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
